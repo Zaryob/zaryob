@@ -4,7 +4,7 @@
 
 My open-source work runs from Linux package management to network analysis and protocol libraries. I also write about these topics in Turkish.
 
-[Blog](https://zaryob.github.io) · [Projects](https://zaryob.github.io/projeler/) · [Email](mailto:zaryob.dev@gmail.com) · [X](https://x.com/pyrz_suleyman)
+[Blog](https://zaryob.github.io) · [Projects](https://zaryob.github.io/projeler/) · [Email](mailto:zaryob.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/suleyman-poyraz/) · [X](https://x.com/pyrz_suleyman)
 
 ---
 
@@ -22,8 +22,8 @@ My open-source work runs from Linux package management to network analysis and p
 | --- | --- | --- |
 | [**imshark**](https://github.com/Zaryob/imshark) | `C++20` `Dear ImGui` | Packet analyzer for live traffic and saved captures. Covers TCP/IP reassembly, stream inspection, display filters and TLS decryption with session keys. The UI links each decoded field to its packet bytes. |
 | [**docker-tui**](https://github.com/Zaryob/docker-tui) | `Go` `Docker Engine API` | Terminal UI for Docker with Compose controls, combined logs, live resource stats, image builds and an embedded container shell. Daemon events keep the views up to date. |
-| [**abitur**](https://github.com/Zaryob/abitur) | `Elf Parser` | Structural ABI comparison for ELF libraries, with command-line and Dear ImGui interfaces. |
-| [**Performer**](https://github.com/Zaryob/Performer) | `C++` `Dear ImGui` | Performer measures CPU use, waiting, and lock contention in Linux processes. It writes a portable .tgz bundle; the offline viewer opens bundles in the browser and compares two runs. |
+| [**abitur**](https://github.com/Zaryob/abitur) | `C++` `Dear ImGui` `DWARF` | Structural ABI comparison for Linux ELF and macOS Mach-O libraries. Reports removed exports, changed signatures and struct layouts as text, JSON or SARIF, from the command line or a Dear ImGui desktop app. |
+| [**Performer**](https://github.com/Zaryob/Performer) | `Python` `eBPF` `bpftrace` | Performer measures CPU use, waiting, and lock contention in Linux processes. It writes a portable .tgz bundle; the offline viewer opens bundles in the browser and compares two runs. |
 
 ### Libraries
 
@@ -36,6 +36,7 @@ My open-source work runs from Linux package management to network analysis and p
 
 | Project | Stack | Summary |
 | --- | --- | --- |
+| [**Fumiha**](https://github.com/Zaryob/Fumiha) | `Kotlin` `Android` | Offline library, reader and notebook for e-ink tablets. Mark a passage, drop it onto a notebook page and write beside it by hand; on BOOX tablets the device's own pen engine lays down the ink. |
 | [**Sift**](https://github.com/Zaryob/Sift) | `Swift` `SwiftUI` `SwiftData` | Native RSS reader for macOS and iOS. Ranks articles, collapses duplicate stories and extracts readable content, with optional on-device summaries through Apple's Foundation Models. |
 
 
@@ -53,6 +54,7 @@ I write about C and C++, operating systems, networks and the questions around bu
 - **[kilavuzlar: Technical guides](https://github.com/Zaryob/kilavuzlar)**: notes on the tools and systems I work with
 - **[syscall: Linux System Call Reference](https://zaryob.github.io/syscall/)**: a reference for Linux system calls, with links to the kernel source and man pages
 - **[execmap: Linux Executable Format Reference](https://zaryob.github.io/execmap/)**: a reference for ELF and other executable formats, with links to the kernel source and man pages
+- **[wire: Network Protocol Header Reference](https://zaryob.github.io/wire/)**: a bit-level reference for 51 network protocols, with bit diagrams, field tables and example packets, each field linked to its RFC section
 - **[pin-atlas: Development Board Pin Reference](https://zaryob.github.io/pin-atlas/)**: an interactive reference for development boards and microcontrollers
 
 ---
